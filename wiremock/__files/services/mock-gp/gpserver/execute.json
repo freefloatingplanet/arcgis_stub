@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "paramName": "output",
+      "dataType": "GPString",
+      "value": "mock gp execute success"
+    }
+  ],
+  "messages": [
+    {
+      "type": "esriJobMessageTypeInformative",
+      "description": "mock execute completed"
+    }
+  ]
+}

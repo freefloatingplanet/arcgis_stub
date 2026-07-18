@@ -1,0 +1,16 @@
+{
+  "name": "mock-basemap-root",
+  "request": {
+    "method": "GET",
+    "urlPath": "/arcgis/rest/services/mock-basemap/MapServer"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-basemap/mapserver/root.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

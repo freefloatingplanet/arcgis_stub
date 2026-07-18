@@ -1,0 +1,58 @@
+{
+  "currentVersion": 10.81,
+  "id": 0,
+  "name": "Tokyo Facilities",
+  "type": "Feature Layer",
+  "description": "FeatureServer 用のサンプルポイントです。",
+  "geometryType": "esriGeometryPoint",
+  "copyrightText": "Mock feature service for development",
+  "defaultVisibility": true,
+  "minScale": 0,
+  "maxScale": 0,
+  "extent": {
+    "xmin": 139.68,
+    "ymin": 35.65,
+    "xmax": 139.79,
+    "ymax": 35.72,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "displayField": "name",
+  "fields": [
+    { "name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID" },
+    { "name": "name", "type": "esriFieldTypeString", "alias": "名称", "length": 100 },
+    { "name": "category", "type": "esriFieldTypeString", "alias": "分類", "length": 50 },
+    { "name": "description", "type": "esriFieldTypeString", "alias": "説明", "length": 255 },
+    { "name": "lon", "type": "esriFieldTypeDouble", "alias": "経度" },
+    { "name": "lat", "type": "esriFieldTypeDouble", "alias": "緯度" },
+    { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" }
+  ],
+  "geometryField": { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" },
+  "objectIdField": "OBJECTID",
+  "uniqueIdField": { "name": "OBJECTID", "isSystemMaintained": true },
+  "drawingInfo": {
+    "renderer": {
+      "type": "simple",
+      "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSDiamond",
+        "color": [241, 196, 15, 255],
+        "size": 10,
+        "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [255, 255, 255, 255],
+          "width": 1.5
+        }
+      }
+    }
+  },
+  "hasAttachments": false,
+  "hasM": false,
+  "hasZ": false,
+  "supportsAdvancedQueries": true,
+  "supportedQueryFormats": "JSON",
+  "capabilities": "Query"
+}

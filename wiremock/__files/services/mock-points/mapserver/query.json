@@ -1,0 +1,51 @@
+{
+  "objectIdFieldName": "OBJECTID",
+  "uniqueIdField": { "name": "OBJECTID", "isSystemMaintained": true },
+  "globalIdFieldName": "",
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": { "wkid": 102100, "latestWkid": 3857 },
+  "fields": [
+    { "name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID" },
+    { "name": "name", "type": "esriFieldTypeString", "alias": "名称", "length": 100 },
+    { "name": "category", "type": "esriFieldTypeString", "alias": "分類", "length": 50 },
+    { "name": "description", "type": "esriFieldTypeString", "alias": "説明", "length": 255 },
+    { "name": "lon", "type": "esriFieldTypeDouble", "alias": "経度" },
+    { "name": "lat", "type": "esriFieldTypeDouble", "alias": "緯度" },
+    { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "name": "東京都庁",
+        "category": "行政",
+        "description": "新宿区にある東京都の行政庁舎です。",
+        "lon": 139.6917,
+        "lat": 35.6895
+      },
+      "geometry": { "x": 15550408.912, "y": 4257980.732 }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "name": "東京タワー",
+        "category": "観光",
+        "description": "港区にある東京を代表するランドマークです。",
+        "lon": 139.7454,
+        "lat": 35.6586
+      },
+      "geometry": { "x": 15556386.769, "y": 4253746.373 }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 3,
+        "name": "東京駅",
+        "category": "交通",
+        "description": "丸の内にある主要ターミナル駅です。",
+        "lon": 139.7671,
+        "lat": 35.6812
+      },
+      "geometry": { "x": 15558802.402, "y": 4256843.187 }
+    }
+  ]
+}

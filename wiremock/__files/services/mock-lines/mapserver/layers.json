@@ -1,0 +1,55 @@
+{
+  "layers": [
+    {
+      "currentVersion": 10.81,
+      "id": 0,
+      "name": "Tokyo Routes",
+      "type": "Feature Layer",
+      "description": "東京都内のサンプルラインです。",
+      "geometryType": "esriGeometryPolyline",
+      "copyrightText": "Mock line service for development",
+      "parentLayer": null,
+      "subLayers": [],
+      "minScale": 0,
+      "maxScale": 0,
+      "defaultVisibility": true,
+      "extent": {
+        "xmin": 15536000,
+        "ymin": 4249000,
+        "xmax": 15570000,
+        "ymax": 4261000,
+        "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+      },
+      "displayField": "name",
+      "fields": [
+        { "name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID" },
+        { "name": "name", "type": "esriFieldTypeString", "alias": "名称", "length": 100 },
+        { "name": "category", "type": "esriFieldTypeString", "alias": "分類", "length": 50 },
+        { "name": "description", "type": "esriFieldTypeString", "alias": "説明", "length": 255 },
+        { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" }
+      ],
+      "geometryField": { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" },
+      "objectIdField": "OBJECTID",
+      "uniqueIdField": { "name": "OBJECTID", "isSystemMaintained": true },
+      "drawingInfo": {
+        "renderer": {
+          "type": "simple",
+          "symbol": {
+            "type": "esriSLS",
+            "style": "esriSLSSolid",
+            "color": [52, 152, 219, 255],
+            "width": 3
+          }
+        }
+      },
+      "hasM": false,
+      "hasZ": false,
+      "hasStaticData": true,
+      "maxRecordCount": 2000,
+      "supportsAdvancedQueries": true,
+      "supportedQueryFormats": "JSON",
+      "capabilities": "Query"
+    }
+  ],
+  "tables": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "mock-image-info",
+  "request": {
+    "method": "GET",
+    "urlPath": "/arcgis/rest/services/mock-image/ImageServer/info"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-image/imageserver/info.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

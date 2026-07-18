@@ -1,0 +1,24 @@
+{
+  "currentVersion": 10.81,
+  "serviceDescription": "WireMock の identify 用 MapServer スタブです。",
+  "mapName": "Mock Identify",
+  "description": "Dummy identify map service for development",
+  "copyrightText": "Mock identify service for development",
+  "supportsDynamicLayers": false,
+  "layers": [
+    {
+      "id": 0,
+      "name": "Identify Targets",
+      "parentLayerId": -1,
+      "defaultVisibility": true,
+      "subLayerIds": null,
+      "minScale": 0,
+      "maxScale": 0,
+      "type": "Feature Layer",
+      "geometryType": "esriGeometryPoint"
+    }
+  ],
+  "tables": [],
+  "spatialReference": { "wkid": 102100, "latestWkid": 3857 },
+  "capabilities": "Map,Query,Data"
+}

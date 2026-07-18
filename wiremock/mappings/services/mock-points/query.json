@@ -1,0 +1,16 @@
+{
+  "name": "mock-points-query",
+  "request": {
+    "method": "ANY",
+    "urlPath": "/arcgis/rest/services/mock-points/MapServer/0/query"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-points/mapserver/query.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

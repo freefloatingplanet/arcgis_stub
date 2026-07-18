@@ -1,0 +1,16 @@
+{
+  "name": "mock-points-root",
+  "request": {
+    "method": "GET",
+    "urlPath": "/arcgis/rest/services/mock-points/MapServer"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-points/mapserver/root.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

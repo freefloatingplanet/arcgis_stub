@@ -1,0 +1,19 @@
+{
+  "bandCount": 4,
+  "pixelType": "U8",
+  "noDataValue": null,
+  "extent": {
+    "xmin": 139.68,
+    "ymin": 35.65,
+    "xmax": 139.79,
+    "ymax": 35.72,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "objectIdFieldName": "OBJECTID",
+  "uniqueIdField": { "name": "OBJECTID", "isSystemMaintained": true },
+  "globalIdFieldName": "",
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": { "wkid": 4326, "latestWkid": 4326 },
+  "fields": [
+    { "name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID" },
+    { "name": "name", "type": "esriFieldTypeString", "alias": "名称", "length": 100 },
+    { "name": "category", "type": "esriFieldTypeString", "alias": "分類", "length": 50 },
+    { "name": "description", "type": "esriFieldTypeString", "alias": "説明", "length": 255 },
+    { "name": "lon", "type": "esriFieldTypeDouble", "alias": "経度" },
+    { "name": "lat", "type": "esriFieldTypeDouble", "alias": "緯度" },
+    { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "name": "新宿御苑前施設",
+        "category": "施設",
+        "description": "FeatureServer のサンプル 1 件目です。",
+        "lon": 139.7101,
+        "lat": 35.6884
+      },
+      "geometry": {
+        "x": 139.7101,
+        "y": 35.6884
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "name": "大手町施設",
+        "category": "施設",
+        "description": "FeatureServer のサンプル 2 件目です。",
+        "lon": 139.7667,
+        "lat": 35.6840
+      },
+      "geometry": {
+        "x": 139.7667,
+        "y": 35.6840
+      }
+    }
+  ]
+}

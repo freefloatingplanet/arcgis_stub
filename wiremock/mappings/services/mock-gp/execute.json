@@ -1,0 +1,16 @@
+{
+  "name": "mock-gp-execute",
+  "request": {
+    "method": "ANY",
+    "urlPath": "/arcgis/rest/services/mock-gp/GPServer/SampleTask/execute"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-gp/gpserver/execute.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

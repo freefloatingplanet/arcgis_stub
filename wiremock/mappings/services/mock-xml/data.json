@@ -1,0 +1,16 @@
+{
+  "name": "mock-xml-data",
+  "request": {
+    "method": "GET",
+    "urlPath": "/mock/xml"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-xml/payload/data.xml",
+    "headers": {
+      "Content-Type": "application/xml; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

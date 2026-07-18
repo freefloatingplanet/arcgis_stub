@@ -1,0 +1,41 @@
+{
+  "currentVersion": 10.81,
+  "serviceDescription": "WireMock のライン用 MapServer スタブです。",
+  "mapName": "Mock Lines",
+  "description": "Dummy polyline map service for development",
+  "copyrightText": "Mock line service for development",
+  "supportsDynamicLayers": false,
+  "layers": [
+    {
+      "id": 0,
+      "name": "Tokyo Routes",
+      "parentLayerId": -1,
+      "defaultVisibility": true,
+      "subLayerIds": null,
+      "minScale": 0,
+      "maxScale": 0,
+      "type": "Feature Layer",
+      "geometryType": "esriGeometryPolyline"
+    }
+  ],
+  "tables": [],
+  "spatialReference": { "wkid": 102100, "latestWkid": 3857 },
+  "singleFusedMapCache": false,
+  "capabilities": "Map,Query,Data",
+  "supportedQueryFormats": "JSON",
+  "initialExtent": {
+    "xmin": 15536000,
+    "ymin": 4249000,
+    "xmax": 15570000,
+    "ymax": 4261000,
+    "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+  },
+  "fullExtent": {
+    "xmin": 15536000,
+    "ymin": 4249000,
+    "xmax": 15570000,
+    "ymax": 4261000,
+    "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+  },
+  "units": "esriMeters"
+}

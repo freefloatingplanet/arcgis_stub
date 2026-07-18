@@ -1,0 +1,35 @@
+{
+  "objectIdFieldName": "OBJECTID",
+  "uniqueIdField": { "name": "OBJECTID", "isSystemMaintained": true },
+  "globalIdFieldName": "",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": { "wkid": 4326, "latestWkid": 4326 },
+  "fields": [
+    { "name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID" },
+    { "name": "name", "type": "esriFieldTypeString", "alias": "名称", "length": 100 },
+    { "name": "category", "type": "esriFieldTypeString", "alias": "分類", "length": 50 },
+    { "name": "description", "type": "esriFieldTypeString", "alias": "説明", "length": 255 },
+    { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "name": "皇居周辺サンプル",
+        "category": "行政エリア",
+        "description": "東京駅周辺に重なるダミーポリゴンです。"
+      },
+      "geometry": {
+        "rings": [
+          [
+            [139.7420, 35.6760],
+            [139.7720, 35.6760],
+            [139.7720, 35.6885],
+            [139.7420, 35.6885],
+            [139.7420, 35.6760]
+          ]
+        ]
+      }
+    }
+  ]
+}

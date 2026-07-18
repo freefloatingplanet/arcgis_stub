@@ -1,0 +1,16 @@
+{
+  "name": "mock-features-layer0",
+  "request": {
+    "method": "GET",
+    "urlPath": "/arcgis/rest/services/mock-features/FeatureServer/0"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-features/featureserver/layer0.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "mock-xml-fallback",
+  "priority": 100,
+  "request": {
+    "method": "ANY",
+    "urlPattern": "/mock/xml/.*"
+  },
+  "response": {
+    "status": 404,
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><error><code>404</code><message>Stub not found</message></error>",
+    "headers": {
+      "Content-Type": "application/xml; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*"
+    }
+  }
+}

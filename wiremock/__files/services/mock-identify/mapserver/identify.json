@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "layerId": 0,
+      "layerName": "Identify Targets",
+      "displayFieldName": "name",
+      "attributes": {
+        "OBJECTID": 1,
+        "name": "東京駅 identify",
+        "category": "駅",
+        "description": "identify 用のダミー結果です。"
+      },
+      "geometryType": "esriGeometryPoint",
+      "geometry": {
+        "x": 15558802.402,
+        "y": 4256843.187,
+        "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+      },
+      "value": "東京駅 identify"
+    },
+    {
+      "layerId": 0,
+      "layerName": "Identify Targets",
+      "displayFieldName": "name",
+      "attributes": {
+        "OBJECTID": 2,
+        "name": "東京タワー identify",
+        "category": "観光",
+        "description": "identify 用の2件目ダミー結果です。"
+      },
+      "geometryType": "esriGeometryPoint",
+      "geometry": {
+        "x": 15556386.769,
+        "y": 4253746.373,
+        "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+      },
+      "value": "東京タワー identify"
+    }
+  ]
+}

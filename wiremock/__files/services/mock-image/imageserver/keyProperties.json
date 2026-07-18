@@ -1,0 +1,9 @@
+{
+  "keyProperties": [],
+  "BandProperties": [],
+  "SensorProperties": [],
+  "RasterInfo": {
+    "bandCount": 4,
+    "pixelType": "U8"
+  }
+}

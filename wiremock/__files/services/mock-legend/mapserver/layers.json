@@ -1,0 +1,12 @@
+{
+  "layers": [
+    {
+      "id": 0,
+      "name": "Legend Target",
+      "type": "Feature Layer",
+      "geometryType": "esriGeometryPolygon",
+      "displayField": "name"
+    }
+  ],
+  "tables": []
+}

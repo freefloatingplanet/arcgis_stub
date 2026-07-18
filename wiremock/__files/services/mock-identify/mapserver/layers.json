@@ -1,0 +1,19 @@
+{
+  "layers": [
+    {
+      "id": 0,
+      "name": "Identify Targets",
+      "type": "Feature Layer",
+      "geometryType": "esriGeometryPoint",
+      "displayField": "name",
+      "fields": [
+        { "name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID" },
+        { "name": "name", "type": "esriFieldTypeString", "alias": "名称", "length": 100 },
+        { "name": "category", "type": "esriFieldTypeString", "alias": "分類", "length": 50 },
+        { "name": "description", "type": "esriFieldTypeString", "alias": "説明", "length": 255 },
+        { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" }
+      ]
+    }
+  ],
+  "tables": []
+}

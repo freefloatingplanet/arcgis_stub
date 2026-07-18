@@ -1,0 +1,10 @@
+{
+  "currentVersion": 10.81,
+  "serviceDescription": "WireMock の GPServer スタブです。",
+  "tasks": [
+    "SampleTask"
+  ],
+  "executionType": "esriExecutionTypeSynchronous",
+  "resultMapServerName": "",
+  "maximumRecords": 2000
+}

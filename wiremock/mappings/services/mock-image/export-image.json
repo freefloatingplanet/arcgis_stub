@@ -1,0 +1,16 @@
+{
+  "name": "mock-image-export-image",
+  "request": {
+    "method": "ANY",
+    "urlPath": "/arcgis/rest/services/mock-image/ImageServer/exportImage"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-image/images/sample-image.png",
+    "headers": {
+      "Content-Type": "image/png",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

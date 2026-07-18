@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "generatedAt": "2026-07-18T00:00:00Z",
+  "items": [
+    {
+      "id": 1,
+      "name": "sample-a",
+      "type": "json",
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "sample-b",
+      "type": "json",
+      "enabled": false
+    }
+  ]
+}

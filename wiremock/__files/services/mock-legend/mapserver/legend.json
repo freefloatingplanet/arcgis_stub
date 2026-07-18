@@ -1,0 +1,26 @@
+{
+  "layers": [
+    {
+      "layerId": 0,
+      "layerName": "Legend Target",
+      "legend": [
+        {
+          "label": "対象エリア",
+          "url": null,
+          "imageData": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAusB9WHZcKQAAAAASUVORK5CYII=",
+          "contentType": "image/png",
+          "height": 20,
+          "width": 20
+        },
+        {
+          "label": "補助ライン",
+          "url": null,
+          "imageData": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAusB9WHZcKQAAAAASUVORK5CYII=",
+          "contentType": "image/png",
+          "height": 20,
+          "width": 20
+        }
+      ]
+    }
+  ]
+}

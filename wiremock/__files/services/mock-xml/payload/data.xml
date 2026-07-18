@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+  <status>ok</status>
+  <generatedAt>2026-07-18T00:00:00Z</generatedAt>
+  <items>
+    <item id="1" type="xml" enabled="true">sample-a</item>
+    <item id="2" type="xml" enabled="false">sample-b</item>
+  </items>
+</response>

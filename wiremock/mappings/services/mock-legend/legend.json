@@ -1,0 +1,16 @@
+{
+  "name": "mock-legend-legend",
+  "request": {
+    "method": "ANY",
+    "urlPath": "/arcgis/rest/services/mock-legend/MapServer/legend"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-legend/mapserver/legend.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

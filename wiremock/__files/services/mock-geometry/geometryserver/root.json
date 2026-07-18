@@ -1,0 +1,16 @@
+{
+  "currentVersion": 10.81,
+  "serviceDescription": "WireMock の GeometryServer スタブです。",
+  "name": "mock-geometry",
+  "description": "Fixed GeometryServer responses for development",
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "units": [
+    "esriDecimalDegrees",
+    "esriMeters",
+    "esriKilometers"
+  ],
+  "capabilities": "Geometry"
+}

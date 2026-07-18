@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ArcGIS Maps SDK 4.23 WireMock Basemap Sample</title>
+
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://js.arcgis.com/4.23/esri/themes/light/main.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://esri.github.io/bootstrap-map-js/src/css/bootstrapmap.css"
+    />
+
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      body {
+        background: #f5f5f5;
+      }
+
+      .page-wrap {
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
+
+      #viewDiv {
+        min-height: 500px;
+        height: 70vh;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        overflow: hidden;
+      }
+
+      .panel-note {
+        margin-top: 15px;
+      }
+
+      .service-list,
+      .legend-list {
+        margin-bottom: 0;
+        padding-left: 18px;
+      }
+
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+
+      .legend-item img {
+        width: 20px;
+        height: 20px;
+        border: 1px solid #ccc;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container page-wrap">
+      <div class="row">
+        <div class="col-xs-12">
+          <div class="page-header" style="margin-top: 0">
+            <h3>ArcGIS API for JavaScript 4.23 WireMock 背景地図サンプル</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-8">
+          <div id="viewDiv"></div>
+        </div>
+        <div class="col-sm-4">
+          <div class="panel panel-default">
+            <div class="panel-heading">説明</div>
+            <div class="panel-body">
+              <p>背景地図・ポイント・ライン・ポリゴンは、WireMock の ArcGIS MapServer 風スタブを利用しています。</p>
+              <p>identify と legend の応答結果は右側パネルに表示します。</p>
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">カーソル座標</div>
+            <div class="panel-body" id="cursorPanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">表示サービス</div>
+            <div class="panel-body">
+              <ul class="service-list">
+                <li>mock-basemap</li>
+                <li>mock-image</li>
+                <li>mock-features</li>
+                <li>mock-geometry</li>
+                <li>mock-gp</li>
+                <li>mock-points</li>
+                <li>mock-lines</li>
+                <li>mock-polygons</li>
+                <li>mock-identify</li>
+                <li>mock-legend</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">ImageService</div>
+            <div class="panel-body" id="imageServicePanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">FeatureServer</div>
+            <div class="panel-body" id="featureServerPanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">GeometryServer</div>
+            <div class="panel-body" id="geometryServicePanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">GPServer</div>
+            <div class="panel-body" id="gpServerPanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">identify 結果</div>
+            <div class="panel-body" id="identifyPanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">legend</div>
+            <div class="panel-body" id="legendPanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">mock/json</div>
+            <div class="panel-body" id="jsonPanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="panel panel-default">
+            <div class="panel-heading">mock/xml</div>
+            <div class="panel-body" id="xmlPanel">
+              読み込み中...
+            </div>
+          </div>
+
+          <div class="alert alert-info panel-note">
+            WireMock を <code>http://localhost:8080</code> で起動したあと、
+            ポイント・ライン・ポリゴンをクリックしてポップアップを確認してください。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      var dojoConfig = {
+        async: true,
+        packages: [
+          {
+            name: "app",
+            location: window.location.href.substring(0, window.location.href.lastIndexOf("/")) + "/js/app"
+          }
+        ]
+      };
+    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="https://js.arcgis.com/4.23/"></script>
+    <script>
+      require(["app/main"], function (main) {
+        main.start();
+      });
+    </script>
+  </body>
+</html>

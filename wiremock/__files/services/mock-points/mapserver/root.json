@@ -1,0 +1,41 @@
+{
+  "currentVersion": 10.81,
+  "serviceDescription": "WireMock で配信するポイント用 MapServer スタブです。",
+  "mapName": "Mock Points",
+  "description": "Dummy point map service for development",
+  "copyrightText": "Mock point service for development",
+  "supportsDynamicLayers": false,
+  "layers": [
+    {
+      "id": 0,
+      "name": "Tokyo Landmarks",
+      "parentLayerId": -1,
+      "defaultVisibility": true,
+      "subLayerIds": null,
+      "minScale": 0,
+      "maxScale": 0,
+      "type": "Feature Layer",
+      "geometryType": "esriGeometryPoint"
+    }
+  ],
+  "tables": [],
+  "spatialReference": { "wkid": 102100, "latestWkid": 3857 },
+  "singleFusedMapCache": false,
+  "capabilities": "Map,Query,Data",
+  "supportedQueryFormats": "JSON",
+  "initialExtent": {
+    "xmin": 15536000,
+    "ymin": 4249000,
+    "xmax": 15570000,
+    "ymax": 4261000,
+    "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+  },
+  "fullExtent": {
+    "xmin": 15536000,
+    "ymin": 4249000,
+    "xmax": 15570000,
+    "ymax": 4261000,
+    "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+  },
+  "units": "esriMeters"
+}

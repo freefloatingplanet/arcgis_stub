@@ -1,0 +1,52 @@
+{
+  "currentVersion": 10.81,
+  "serviceDescription": "WireMock の FeatureServer スタブです。",
+  "hasVersionedData": false,
+  "supportsDisconnectedEditing": false,
+  "supportsApplyEditsWithGlobalIds": false,
+  "supportsRelationshipsResource": false,
+  "syncEnabled": false,
+  "maxRecordCount": 2000,
+  "supportedQueryFormats": "JSON",
+  "capabilities": "Query",
+  "description": "Dummy FeatureServer for development",
+  "copyrightText": "Mock feature service for development",
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "initialExtent": {
+    "xmin": 139.68,
+    "ymin": 35.65,
+    "xmax": 139.79,
+    "ymax": 35.72,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "fullExtent": {
+    "xmin": 139.68,
+    "ymin": 35.65,
+    "xmax": 139.79,
+    "ymax": 35.72,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "layers": [
+    {
+      "id": 0,
+      "name": "Tokyo Facilities",
+      "defaultVisibility": true,
+      "parentLayerId": -1,
+      "subLayerIds": null,
+      "minScale": 0,
+      "maxScale": 0,
+      "type": "Feature Layer",
+      "geometryType": "esriGeometryPoint"
+    }
+  ],
+  "tables": []
+}

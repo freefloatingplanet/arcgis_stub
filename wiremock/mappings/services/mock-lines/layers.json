@@ -1,0 +1,16 @@
+{
+  "name": "mock-lines-layers",
+  "request": {
+    "method": "GET",
+    "urlPath": "/arcgis/rest/services/mock-lines/MapServer/layers"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-lines/mapserver/layers.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

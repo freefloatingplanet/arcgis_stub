@@ -1,0 +1,24 @@
+{
+  "name": "mock-points-fallback",
+  "priority": 100,
+  "request": {
+    "method": "ANY",
+    "urlPattern": "/arcgis/rest/services/mock-points/.*"
+  },
+  "response": {
+    "status": 404,
+    "jsonBody": {
+      "error": {
+        "code": 404,
+        "message": "Stub not found",
+        "details": [
+          "WireMock に未定義のポイント用リクエストです。必要なエンドポイントを mappings に追加してください。"
+        ]
+      }
+    },
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*"
+    }
+  }
+}

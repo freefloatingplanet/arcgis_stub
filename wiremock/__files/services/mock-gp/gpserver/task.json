@@ -1,0 +1,24 @@
+{
+  "name": "SampleTask",
+  "displayName": "SampleTask",
+  "category": "Mock",
+  "helpUrl": "",
+  "executionType": "esriExecutionTypeSynchronous",
+  "parameters": [
+    {
+      "name": "inputText",
+      "dataType": "GPString",
+      "displayName": "inputText",
+      "direction": "esriGPParameterDirectionInput",
+      "defaultValue": "demo",
+      "parameterType": "esriGPParameterTypeOptional"
+    },
+    {
+      "name": "output",
+      "dataType": "GPString",
+      "displayName": "output",
+      "direction": "esriGPParameterDirectionOutput",
+      "parameterType": "esriGPParameterTypeRequired"
+    }
+  ]
+}

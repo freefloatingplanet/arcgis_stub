@@ -1,0 +1,69 @@
+{
+  "layers": [
+    {
+      "currentVersion": 10.81,
+      "id": 0,
+      "name": "Tokyo Landmarks",
+      "type": "Feature Layer",
+      "description": "東京都内のサンプルポイントです。",
+      "geometryType": "esriGeometryPoint",
+      "copyrightText": "Mock point service for development",
+      "parentLayer": null,
+      "subLayers": [],
+      "minScale": 0,
+      "maxScale": 0,
+      "defaultVisibility": true,
+      "extent": {
+        "xmin": 15536000,
+        "ymin": 4249000,
+        "xmax": 15570000,
+        "ymax": 4261000,
+        "spatialReference": { "wkid": 102100, "latestWkid": 3857 }
+      },
+      "displayField": "name",
+      "typeIdField": null,
+      "subtypeField": null,
+      "fields": [
+        { "name": "OBJECTID", "type": "esriFieldTypeOID", "alias": "OBJECTID" },
+        { "name": "name", "type": "esriFieldTypeString", "alias": "名称", "length": 100 },
+        { "name": "category", "type": "esriFieldTypeString", "alias": "分類", "length": 50 },
+        { "name": "description", "type": "esriFieldTypeString", "alias": "説明", "length": 255 },
+        { "name": "lon", "type": "esriFieldTypeDouble", "alias": "経度" },
+        { "name": "lat", "type": "esriFieldTypeDouble", "alias": "緯度" },
+        { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" }
+      ],
+      "geometryField": { "name": "Shape", "type": "esriFieldTypeGeometry", "alias": "Shape" },
+      "objectIdField": "OBJECTID",
+      "uniqueIdField": { "name": "OBJECTID", "isSystemMaintained": true },
+      "drawingInfo": {
+        "renderer": {
+          "type": "simple",
+          "symbol": {
+            "type": "esriSMS",
+            "style": "esriSMSCircle",
+            "color": [217, 83, 79, 255],
+            "size": 10,
+            "outline": {
+              "type": "esriSLS",
+              "style": "esriSLSSolid",
+              "color": [255, 255, 255, 255],
+              "width": 1.5
+            }
+          }
+        }
+      },
+      "hasAttachments": false,
+      "htmlPopupType": "esriServerHTMLPopupTypeNone",
+      "hasM": false,
+      "hasZ": false,
+      "allowGeometryUpdates": false,
+      "hasStaticData": true,
+      "maxRecordCount": 2000,
+      "supportsStatistics": false,
+      "supportsAdvancedQueries": true,
+      "supportedQueryFormats": "JSON",
+      "capabilities": "Query"
+    }
+  ],
+  "tables": []
+}

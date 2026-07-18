@@ -1,0 +1,16 @@
+{
+  "name": "mock-geometry-simplify",
+  "request": {
+    "method": "ANY",
+    "urlPath": "/arcgis/rest/services/mock-geometry/GeometryServer/simplify"
+  },
+  "response": {
+    "status": 200,
+    "bodyFileName": "services/mock-geometry/geometryserver/simplify.json",
+    "headers": {
+      "Content-Type": "application/json; charset=UTF-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store"
+    }
+  }
+}

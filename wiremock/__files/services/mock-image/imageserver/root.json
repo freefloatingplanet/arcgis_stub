@@ -1,0 +1,63 @@
+{
+  "currentVersion": 10.81,
+  "serviceDescription": "WireMock の ImageService スタブです。",
+  "name": "mock-image",
+  "description": "Fixed translucent image for development",
+  "extent": {
+    "xmin": 139.68,
+    "ymin": 35.65,
+    "xmax": 139.79,
+    "ymax": 35.72,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "initialExtent": {
+    "xmin": 139.68,
+    "ymin": 35.65,
+    "xmax": 139.79,
+    "ymax": 35.72,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "fullExtent": {
+    "xmin": 139.68,
+    "ymin": 35.65,
+    "xmax": 139.79,
+    "ymax": 35.72,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "pixelType": "U8",
+  "bandCount": 4,
+  "pixelSizeX": 0.00021484375,
+  "pixelSizeY": 0.00013671875,
+  "minValues": [0, 0, 0, 0],
+  "maxValues": [255, 255, 255, 255],
+  "meanValues": [120, 120, 120, 100],
+  "stdvValues": [50, 50, 50, 20],
+  "hasMultidimensions": false,
+  "hasRasterAttributeTable": false,
+  "allowRasterFunction": false,
+  "allowComputeTiePoints": false,
+  "allowAnalysis": false,
+  "capabilities": "Image,Metadata",
+  "defaultResamplingMethod": "RSP_NearestNeighbor",
+  "allowedMosaicMethods": "NorthWest,Center",
+  "defaultMosaicMethod": "NorthWest",
+  "mosaicOperator": "MT_FIRST",
+  "sortField": "",
+  "sortValue": "",
+  "fields": [],
+  "rasterTypeInfos": [],
+  "format": "png"
+}
