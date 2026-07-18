@@ -1,0 +1,23 @@
+.app-popup-drag-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 8px 2px;
+  padding: 6px 0;
+  border-radius: 999px;
+  background: #f3f3f3;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+
+.app-popup-dragging .app-popup-drag-handle {
+  cursor: grabbing;
+}
+
+.app-popup-drag-grip {
+  width: 42px;
+  height: 4px;
+  border-radius: 999px;
+  background: #bbb;
+}

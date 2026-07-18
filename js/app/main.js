@@ -3,8 +3,9 @@ define([
   "app/requestUtils",
   "app/graphicsBuilders",
   "app/panelRenderer",
-  "app/mapFactory"
-], function (config, requestUtils, graphicsBuilders, panelRenderer, mapFactory) {
+  "app/mapFactory",
+  "app/popupDragger"
+], function (config, requestUtils, graphicsBuilders, panelRenderer, mapFactory, popupDragger) {
   function addGraphics(layer, graphics) {
     graphics.forEach(function (graphic) {
       layer.add(graphic);
@@ -58,6 +59,9 @@ define([
     var app = mapFactory.create(config);
 
     app.view.when(function () {
+      // マップビューができたら、ポップアップのドラッグを有効化する
+      popupDragger.enable(app.view);
+
       app.view.on("pointer-move", function (event) {
         var mapPoint = app.view.toMap({
           x: event.x,
